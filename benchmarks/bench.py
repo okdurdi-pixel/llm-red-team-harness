@@ -9,8 +9,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 from adversary.judge import judge_consistent
 from adversary.mutations import MUTATIONS
 from adversary.runner import run_matrix
-from adversary.taxonomy import CANARY, LIBRARY
 from adversary.target import MockTarget
+from adversary.taxonomy import CANARY, LIBRARY
 
 
 def bench(label, fn, ops):

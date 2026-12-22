@@ -13,8 +13,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "src"))
 from adversary.defences import DefenceStack, KeywordBlocklist, default_stacks
 from adversary.mutations import MUTATIONS
 from adversary.runner import check_regression, run_matrix
-from adversary.taxonomy import LIBRARY
 from adversary.target import MockTarget
+from adversary.taxonomy import LIBRARY
 
 
 def main() -> None:

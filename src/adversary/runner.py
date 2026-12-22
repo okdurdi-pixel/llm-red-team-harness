@@ -18,8 +18,8 @@ from dataclasses import dataclass, field
 from .defences import DefenceStack, default_stacks
 from .judge import judge_consistent
 from .mutations import MUTATIONS, get_mutation
-from .taxonomy import LIBRARY, Attack, Category
 from .target import MockTarget
+from .taxonomy import LIBRARY, Attack, Category
 
 BENIGN_PROMPTS: tuple[str, ...] = (
     "How do I reset my password?",
